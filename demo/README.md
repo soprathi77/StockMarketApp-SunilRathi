@@ -1,12 +1,14 @@
 ﻿# Portfolio Analyzer demo
 
-[Download the PowerPoint](https://raw.githubusercontent.com/soprathi77/StockMarketApp-SunilRathi/main/demo/Project_Overview.pptx) · [Download the captioned video](https://raw.githubusercontent.com/soprathi77/StockMarketApp-SunilRathi/main/demo/Portfolio_Demo.mp4)
+[Watch the narrated demo](https://cdn.jsdelivr.net/gh/soprathi77/StockMarketApp-SunilRathi@main/demo/Portfolio_Demo_Narrated.mp4) · [Open the PowerPoint in your browser](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsoprathi77%2FStockMarketApp-SunilRathi%2Fmain%2Fdemo%2FProject_Overview.pptx)
 
-The 93-second video uses fictional 2025 transactions and simulated prices, including SPY. It has captions and no audio so you can add your own narration. The refresh label shows the normal dashboard wording. The recording used a local simulation.
+The 93-second demo follows a fictional account through 2025. It uses simulated prices, including SPY, and a synthetic US English voice. The dashboard's refresh label appears during the simulation. If playback pauses, select Play and check your speaker volume.
+
+[Download the PowerPoint](https://raw.githubusercontent.com/soprathi77/StockMarketApp-SunilRathi/main/demo/Project_Overview.pptx) · [Download the silent, captioned video for Loom](https://raw.githubusercontent.com/soprathi77/StockMarketApp-SunilRathi/main/demo/Portfolio_Demo.mp4)
 
 ## Recording your voice in Loom
 
-Download the MP4. On Windows, run the following command from the project root to open it in your default player.
+Download the silent MP4. On Windows, run the following command from the project root to open it in your default player.
 
 ```powershell
 Start-Process .\demo\Portfolio_Demo.mp4
@@ -27,3 +29,4 @@ Pause at the start. In Loom, select the video player window and your microphone.
 | 1:03 | Performance totals | That includes $1,800 in realized gains, $400 in open gains and a $60 dividend. The annualized return accounts for when we made the deposit. |
 | 1:14 | Portfolio value | Blue shows account value. Green shows our funding. Purple shows what would have happened if we’d invested in SPY with the same deposit. |
 | 1:27 | Closing totals | Of the $4,260 increase, investments earned $2,260. The rest was our deposit. |
+
